@@ -20,7 +20,9 @@ nobody will guess one. When it suits, and not before:
 
 1. Open the email and press the button in it.
 2. Make an account with a password only you type. Nobody else ever sees it.
-3. **Join**, and the home is under your profile.
+3. Under **Settings**, **Emails**, tick the two boxes that keep your email address private, before you change anything.
+4. Set up two-factor sign-in when GitHub asks: this organisation already requires it of everyone who holds a key.
+5. **Join**, and the home is under your profile.
 
 **One note on the name.** FindYourFeathers is on the organisation's door. GitHub keeps people's login names and
 organisation names in one pool, so pick a different login for yourself. You still own the place.
