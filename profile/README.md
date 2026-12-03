@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="FindYourFeathers on GitHub: nine small stars arrive one by one and join into a single constellation, sage on a dark ground. A place being kept for Heather. A foundation, and nothing more yet." src="https://raw.githubusercontent.com/FindYourFeathers/.github/main/profile/assets/banner.svg" width="100%">
+  <img alt="FindYourFeathers on GitHub: twelve small stars arrive one by one and join into a single constellation, sage on a dark ground. A place being kept for Heather. A foundation, and nothing more yet." src="https://raw.githubusercontent.com/FindYourFeathers/.github/main/profile/assets/banner.svg" width="100%">
 </p>
 
 <p align="center">
