@@ -44,7 +44,7 @@ You don't need to know how to program to own one, or to read what's in it.
 
 ## <img src="profile/assets/icons/gift.svg" width="24" height="24" alt=""> What you have been given
 
-A home, set up by Christopher and his helpers, with the name FindYourFeathers on the door. Inside are nine folders. Each one
+A home, set up by Christopher and his helpers, with the name FindYourFeathers on the door. Inside are twelve folders. Each one
 is a shelf kept ready, and none of them holds anything of yours yet.
 
 | | What | In plain words |
@@ -59,6 +59,9 @@ is a shelf kept ready, and none of them holds anything of yours yet.
 | <img src="profile/assets/icons/file-check.svg" width="16" height="16" alt=""> | 7 · [`ops-standard-operating-procedures-public`](https://github.com/FindYourFeathers/ops-standard-operating-procedures-public) | **Public.** The few of those steps that visitors may read |
 | <img src="profile/assets/icons/sprout.svg" width="16" height="16" alt=""> | 8 · [`proposals`](https://github.com/FindYourFeathers/proposals) | **Private.** Ideas offered, never asked. "Not now" is a complete answer, and so is silence |
 | <img src="profile/assets/icons/landmark.svg" width="16" height="16" alt=""> | 9 · [`legal`](https://github.com/FindYourFeathers/legal) | **Private.** A place for paperwork, if you ever want one: nothing in it yet, and nothing in it is advice |
+| <img src="profile/assets/icons/history.svg" width="16" height="16" alt=""> | 10 · [`changelog-astro`](https://github.com/FindYourFeathers/changelog-astro) | **Private.** A changelog kept ready: where each change to this home could be written down, in plain words. Two first drafts wait there, and nothing is published from it |
+| <img src="profile/assets/icons/globe.svg" width="16" height="16" alt=""> | 11 · [`changelog-astro-public`](https://github.com/FindYourFeathers/changelog-astro-public) | **Public.** Where that changelog could be read one day. Until an owner decides, it holds one quiet front page |
+| <img src="profile/assets/icons/users.svg" width="16" height="16" alt=""> | 12 · [`.github-private`](https://github.com/FindYourFeathers/.github-private) | **Private, for members.** The page members of this home see on GitHub when they are signed in, and a welcome for each member's AI helper. Visitors see the front door instead |
 | <img src="profile/assets/icons/key-round.svg" width="16" height="16" alt=""> | A second owner | a spare key, held by Christopher, so the place never depends on one person, you included |
 
 ## <img src="profile/assets/icons/map.svg" width="24" height="24" alt=""> What to expect
@@ -95,7 +98,7 @@ flowchart LR
 2. **Make an account, with a password only you type.** Use your own email address. Nobody else types the password, sees it or keeps it. *You should see:* a box asking for a username.
 3. **Choose a login name of your own.** Not `FindYourFeathers`: the note below says why. It's public and it lasts, so your first name and something you like works well. *You should see:* a puzzle, or a code sent to your email.
 4. **Enter the code,** and choose the **Free** plan if GitHub asks. *You should see:* a nearly empty page, with a little patterned picture at the top right.
-5. **Keep your email address private.** Five of this home's folders are public, and every change saved on GitHub carries the email address of whoever made it, for anyone to read. GitHub can put a stand-in address there instead. Press the little picture at the top right, then **Settings**, then **Emails**, and tick both **Keep my email addresses private** and **Block command line pushes that expose my email**. Do this before you change anything; it may already be ticked. *You should see:* both boxes ticked. Under the first, GitHub names the stand-in address, which ends in `users.noreply.github.com`.
+5. **Keep your email address private.** Six of this home's folders are public, and every change saved on GitHub carries the email address of whoever made it, for anyone to read. GitHub can put a stand-in address there instead. Press the little picture at the top right, then **Settings**, then **Emails**, and tick both **Keep my email addresses private** and **Block command line pushes that expose my email**. Do this before you change anything; it may already be ticked. *You should see:* both boxes ticked. Under the first, GitHub names the stand-in address, which ends in `users.noreply.github.com`.
 6. **Set up two-factor sign-in.** Go back to the email and press its button once more. This home already requires two-factor sign-in of everyone who holds a key, so a password alone is never enough, and GitHub walks you through it: most simply an authenticator app on your phone. It also gives you recovery codes. Keep them somewhere safe; they are yours alone. This step adds a few minutes. *You should see:* a button to join.
 7. **Join.** Press it. *You should see:* the `FindYourFeathers` page, and its name under your profile.
 

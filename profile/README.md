@@ -18,7 +18,7 @@ What it is for has not been decided, and it will not be decided on these pages. 
 Until then this home waits. It asks nothing of Heather, and nothing of a visitor.
 
 - <img src="https://raw.githubusercontent.com/FindYourFeathers/.github/main/profile/assets/icons/gift.svg" width="16" height="16" alt=""> **A gift, opened at Heather's own pace:** [Opening your gift](https://github.com/FindYourFeathers/.github/blob/main/OPENING-YOUR-GIFT.md) says what has been given, in plain words, and asks for nothing.
-- <img src="https://raw.githubusercontent.com/FindYourFeathers/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **Kept ready:** a private reading room, procedures and proposals. A PDF arrives beside each page once it is on GitHub. None of them holds anything of Heather's yet.
+- <img src="https://raw.githubusercontent.com/FindYourFeathers/.github/main/profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **Kept ready:** a private reading room, procedures, proposals and a changelog. A PDF arrives beside each page once it is on GitHub. None of them holds anything of Heather's yet.
 - <img src="https://raw.githubusercontent.com/FindYourFeathers/.github/main/profile/assets/icons/key-round.svg" width="16" height="16" alt=""> **No single point of failure:** Heather's seat here is an owner's, with a second owner beside it as a spare key.
 
 ## <img src="https://raw.githubusercontent.com/FindYourFeathers/.github/main/profile/assets/icons/book-open.svg" width="24" height="24" alt=""> Decks, procedures and proposals
@@ -50,9 +50,12 @@ Until then this home waits. It asks nothing of Heather, and nothing of a visitor
 | [brand-assets](https://github.com/FindYourFeathers/brand-assets) | a shelf kept for a logo, pictures and colours, and a page on who may use them. It holds none of Heather's yet |
 | [reading-room-public](https://github.com/FindYourFeathers/reading-room-public) | the reading room's public front page, and only the pages listed for visitors (copied in by a sync, never edited by hand) |
 | [ops-standard-operating-procedures-public](https://github.com/FindYourFeathers/ops-standard-operating-procedures-public) | the procedures listed for visitors (copied in by a sync, never edited by hand) |
+| [changelog-astro-public](https://github.com/FindYourFeathers/changelog-astro-public) | where a changelog of this home could be read one day. Until an owner decides, it holds one quiet front page |
 
-Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`, `legal`. Their names are
-public; their contents are not.
+Twelve in all: six public, six private. Private, for the owners: `reading-room`, `ops-standard-operating-procedures`,
+`proposals`, `legal`, and `changelog-astro`, where a changelog's entries would be written. Private, for members:
+`.github-private`, the page members see here when they are signed in, and a welcome for each member's AI helper.
+Their names are public; their contents are not.
 
 ## <img src="https://raw.githubusercontent.com/FindYourFeathers/.github/main/profile/assets/icons/shield-check.svg" width="24" height="24" alt=""> Community health
 
