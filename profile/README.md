@@ -38,7 +38,7 @@ Until then this home waits. It asks nothing of Heather, and nothing of a visitor
 
 | | |
 | --- | --- |
-| <img src="https://raw.githubusercontent.com/FindYourFeathers/.github/main/profile/assets/icons/heart.svg" width="16" height="16" alt=""> **Heather** | this home is kept for Heather, with an owner's seat. What is said here in Heather's name is Heather's alone to decide |
+| <img src="https://raw.githubusercontent.com/FindYourFeathers/.github/main/profile/assets/icons/heart.svg" width="16" height="16" alt=""> **Heather** | this home is kept for Heather, with an owner's seat. Heather's own site is [findyourfeathers.org](https://www.findyourfeathers.org), and nothing here changes it. What is said here in Heather's name is Heather's alone to decide |
 | <img src="https://raw.githubusercontent.com/FindYourFeathers/.github/main/profile/assets/icons/flask-conical.svg" width="16" height="16" alt=""> **Christopher W** ([@drasticstatic](https://github.com/drasticstatic)) | set this home up as a gift and keeps it, with his helpers Alfred ([Claude Code](https://drasticstatic.github.io/anthropas-argus-alfred-public-preview/)) and [Littlebird](https://drasticstatic.github.io/littlebird-ambassador-public-preview/) (he is one of Littlebird's ambassadors, which is why it is named here). He is the second owner: a spare key, so the place never depends on one person |
 
 ## <img src="https://raw.githubusercontent.com/FindYourFeathers/.github/main/profile/assets/icons/building-2.svg" width="24" height="24" alt=""> Repositories
@@ -68,7 +68,7 @@ Their names are public; their contents are not.
 
 - **Code:** MIT, see [`LICENSE`](https://github.com/FindYourFeathers/.github/blob/main/LICENSE)
 - **Written content:** CC BY-SA 4.0, see [`LICENSE-CONTENT`](https://github.com/FindYourFeathers/.github/blob/main/LICENSE-CONTENT)
-- **The FindYourFeathers name, and any logo or mark that arrives later:** Heather's own, covered by neither licence, see [`TRADEMARKS.md`](https://github.com/FindYourFeathers/.github/blob/main/TRADEMARKS.md)
+- **The Find Your Feathers name, the FindYourFeathers name on this door, and any logo or mark that arrives later:** Heather's own, covered by neither licence, see [`TRADEMARKS.md`](https://github.com/FindYourFeathers/.github/blob/main/TRADEMARKS.md)
 
 ---
 

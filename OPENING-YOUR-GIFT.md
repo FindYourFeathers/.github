@@ -139,7 +139,7 @@ Today this is a foundation. What gets built on it, if anything, is yours to say,
 a form. Three things are here for the curious, and only for the curious:
 
 - <img src="profile/assets/icons/book-marked.svg" width="16" height="16" alt=""> **Two plain pages on the words of web3** sit in [the reading room](https://github.com/FindYourFeathers/reading-room). They say what the words mean. They explain; they don't advise.
-- <img src="profile/assets/icons/square-kanban.svg" width="16" height="16" alt=""> **A task board in Linear** exists if it is ever wanted: [linear.app/findyourfeathers](https://linear.app/findyourfeathers). Nothing on it waits for you.
+- <img src="profile/assets/icons/square-kanban.svg" width="16" height="16" alt=""> **A task board in Linear** can be set up if it is ever wanted. Nothing on it would wait for you.
 - <img src="profile/assets/icons/compass.svg" width="16" height="16" alt=""> **A tour of what other homes built this way hold:** [*What a home can hold*](https://github.com/drasticstatic/my-template/blob/main/walkthroughs/WHAT-A-HOME-CAN-HOLD.md).
 
 **What stays true however far this goes:** you decide, your password stays yours, and "not now" is always a complete

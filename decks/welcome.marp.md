@@ -41,7 +41,7 @@ style: |
 ---
 
 <!--
-  FindYourFeathers's welcome, filled from my-template/decks-template/welcome.marp.md (2026-11-01 redesign) in the sage
+  The welcome of FindYourFeathers, filled from my-template/decks-template/welcome.marp.md (2026-11-01 redesign) in the sage
   family (4f8a63, 1f3b2c, 3f6e51, e6f2ea), then read once and reworded for a home that is empty on purpose. Brought up to date on 2026-12-03 for two-factor
   sign-in and email privacy. Public
   (FindYourFeathers/.github/decks). The gift itself is on its own slides, decks/opening-your-gift.marp.md; nothing here
