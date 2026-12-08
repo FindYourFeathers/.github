@@ -1,11 +1,11 @@
 <p align="center">
-  <img alt="FindYourFeathers on GitHub: twelve small stars arrive one by one and join into a single constellation, sage on a dark ground. A place being kept for Heather. A foundation, and nothing more yet." src="https://raw.githubusercontent.com/FindYourFeathers/.github/main/profile/assets/banner.svg" width="100%">
+  <img alt="FindYourFeathers on GitHub: twelve small stars arrive one by one and join into a single constellation, plum on a dark ground. A place being kept for Heather. A foundation, and nothing more yet." src="https://raw.githubusercontent.com/FindYourFeathers/.github/main/profile/assets/banner.svg" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/FindYourFeathers/.github/blob/main/OPENING-YOUR-GIFT.md"><img alt="Opening your gift" src="https://img.shields.io/badge/opening-your_gift-4f8a63?style=flat-square"></a>
-  <img alt="Status: a place being kept" src="https://img.shields.io/badge/status-a_place_being_kept-1f3b2c?style=flat-square">
-  <img alt="Set up on 2026-11-23" src="https://img.shields.io/badge/set_up-2026--11--23-3f6e51?style=flat-square">
+  <a href="https://github.com/FindYourFeathers/.github/blob/main/OPENING-YOUR-GIFT.md"><img alt="Opening your gift" src="https://img.shields.io/badge/opening-your_gift-8c6aa0?style=flat-square"></a>
+  <img alt="Status: a place being kept" src="https://img.shields.io/badge/status-a_place_being_kept-4b3657?style=flat-square">
+  <img alt="Set up on 2026-11-23" src="https://img.shields.io/badge/set_up-2026--11--23-6d517d?style=flat-square">
   <img alt="For Heather" src="https://img.shields.io/badge/for-Heather-64748b?style=flat-square">
 </p>
 

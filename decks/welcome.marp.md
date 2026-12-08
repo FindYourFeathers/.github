@@ -11,38 +11,38 @@ style: |
      the colour strip. Headings and links mix the primary with white, so purple, blue and amber all read on slate.
      Do not hand-edit colours below; change the four placeholders. Icons are inline Lucide SVG (ISC), drawn in the
      text's own colour. */
-  section { background: #0f172a; color: #e2e8f0; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 25px; padding: 52px 64px 56px; border-left: 10px solid #4f8a63; }
+  section { background: #0f172a; color: #e2e8f0; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 25px; padding: 52px 64px 56px; border-left: 10px solid #8c6aa0; }
   section::after { color: #94a3b8; font-size: 0.6em; }
-  section h1 { color: color-mix(in srgb, #4f8a63 55%, white) !important; border-bottom: 2px solid #3f6e51; padding-bottom: 8px; font-size: 1.45em; margin-bottom: 0.45em; }
-  section h2 { color: #e6f2ea !important; font-size: 1.1em; margin: 0.2em 0 0.4em; }
-  strong { color: color-mix(in srgb, #e6f2ea 70%, white); }
+  section h1 { color: color-mix(in srgb, #8c6aa0 55%, white) !important; border-bottom: 2px solid #6d517d; padding-bottom: 8px; font-size: 1.45em; margin-bottom: 0.45em; }
+  section h2 { color: #f4edf7 !important; font-size: 1.1em; margin: 0.2em 0 0.4em; }
+  strong { color: color-mix(in srgb, #f4edf7 70%, white); }
   em { color: #cbd5e1; }
-  a { color: color-mix(in srgb, #4f8a63 40%, white); text-decoration: underline; text-decoration-color: #3f6e51; }
-  code { background: #334155; color: color-mix(in srgb, #e6f2ea 80%, white); padding: 1px 6px; border-radius: 4px; font-size: 0.82em; }
-  pre { background: #1e293b; color: color-mix(in srgb, #e6f2ea 80%, white); border: 1px solid #334155; border-radius: 8px; padding: 12px 16px; font-size: 0.68em; line-height: 1.35; }
+  a { color: color-mix(in srgb, #8c6aa0 40%, white); text-decoration: underline; text-decoration-color: #6d517d; }
+  code { background: #334155; color: color-mix(in srgb, #f4edf7 80%, white); padding: 1px 6px; border-radius: 4px; font-size: 0.82em; }
+  pre { background: #1e293b; color: color-mix(in srgb, #f4edf7 80%, white); border: 1px solid #334155; border-radius: 8px; padding: 12px 16px; font-size: 0.68em; line-height: 1.35; }
   pre code { background: transparent; color: inherit; padding: 0; font-size: 1em; }
   table { border-collapse: collapse; width: 100%; font-size: 0.72em; }
-  section table th { background: #334155; color: color-mix(in srgb, #4f8a63 45%, white); padding: 6px 10px; text-align: left; border: 1px solid #475569; }
+  section table th { background: #334155; color: color-mix(in srgb, #8c6aa0 45%, white); padding: 6px 10px; text-align: left; border: 1px solid #475569; }
   section table td { background: #1e293b; color: #e2e8f0; padding: 5px 10px; border: 1px solid #334155; }
-  blockquote { border-left: 4px solid #4f8a63; background: #1e293b; color: #e2e8f0; padding: 8px 16px; margin: 0.6em 0; font-style: normal; }
+  blockquote { border-left: 4px solid #8c6aa0; background: #1e293b; color: #e2e8f0; padding: 8px 16px; margin: 0.6em 0; font-style: normal; }
   ul, ol { margin-top: 0.2em; }
   li { margin: 0.18em 0; }
   .small { font-size: 0.66em; color: #94a3b8; }
-  .stop { display: inline-block; min-width: 1.6em; height: 1.6em; line-height: 1.6em; border-radius: 50%; text-align: center; background: color-mix(in srgb, #4f8a63 60%, white); color: #0f172a; font-weight: 700; font-size: 0.8em; margin-right: 0.35em; }
-  svg.i { width: 1em; height: 1em; vertical-align: -0.15em; margin-right: 0.3em; color: color-mix(in srgb, #4f8a63 55%, white); }
+  .stop { display: inline-block; min-width: 1.6em; height: 1.6em; line-height: 1.6em; border-radius: 50%; text-align: center; background: color-mix(in srgb, #8c6aa0 60%, white); color: #0f172a; font-weight: 700; font-size: 0.8em; margin-right: 0.35em; }
+  svg.i { width: 1em; height: 1em; vertical-align: -0.15em; margin-right: 0.3em; color: color-mix(in srgb, #8c6aa0 55%, white); }
   h1 svg.i, h2 svg.i { margin-right: 0.35em; }
   .rail { display: flex; height: 14px; margin: 18px 0 0; border-radius: 3px; overflow: hidden; }
   .rail span { flex: 1; }
-  .s1 { background: #1f3b2c } .s2 { background: #3f6e51 } .s3 { background: #4f8a63 } .s4 { background: #e6f2ea }
-  section.lead { border-left: none; background: linear-gradient(135deg, color-mix(in srgb, #1f3b2c 55%, #1e293b) 0%, #0f172a 70%); justify-content: center; }
+  .s1 { background: #4b3657 } .s2 { background: #6d517d } .s3 { background: #8c6aa0 } .s4 { background: #f4edf7 }
+  section.lead { border-left: none; background: linear-gradient(135deg, color-mix(in srgb, #4b3657 55%, #1e293b) 0%, #0f172a 70%); justify-content: center; }
   section.lead h1 { border: none; font-size: 2.3em; color: #f8fafc !important; margin-bottom: 0.1em; }
-  section.lead h2 { color: #e6f2ea !important; font-size: 1.15em; font-weight: 400; }
-  section.lead .kicker { color: color-mix(in srgb, #4f8a63 60%, white); letter-spacing: 0.25em; font-size: 0.6em; font-weight: 700; }
+  section.lead h2 { color: #f4edf7 !important; font-size: 1.15em; font-weight: 400; }
+  section.lead .kicker { color: color-mix(in srgb, #8c6aa0 60%, white); letter-spacing: 0.25em; font-size: 0.6em; font-weight: 700; }
 ---
 
 <!--
-  The welcome of FindYourFeathers, filled from my-template/decks-template/welcome.marp.md (2026-11-01 redesign) in the sage
-  family (4f8a63, 1f3b2c, 3f6e51, e6f2ea), then read once and reworded for a home that is empty on purpose. Brought up to date on 2026-12-03 for two-factor
+  The welcome of FindYourFeathers, filled from my-template/decks-template/welcome.marp.md (2026-11-01 redesign) in the plum
+  family (8c6aa0, 4b3657, 6d517d, f4edf7), then read once and reworded for a home that is empty on purpose. Brought up to date on 2026-12-03 for two-factor
   sign-in and email privacy. Public
   (FindYourFeathers/.github/decks). The gift itself is on its own slides, decks/opening-your-gift.marp.md; nothing here
   asks anything of anyone. Render: my-template/decks-template/README.md.
@@ -80,7 +80,7 @@ style: |
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8" /> <rect width="16" height="12" x="4" y="8" rx="2" /> <path d="M2 14h2" /> <path d="M20 14h2" /> <path d="M15 13v2" /> <path d="M9 13v2" /></svg> **Your helper** (Claude, ChatGPT, Grok, Littlebird, any of them), which reads the pages you hand it, never more than you can.
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="3" /> <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" /> <circle cx="18" cy="5" r="3" /></svg> Every slide points at a real page. The deck shows the **order**; the pages hold the detail.
 
-> Read it once top to bottom. After that, jump to the stop you need. Everything written for FindYourFeathers wears these four shades of sage for now, so you can tell whose page it is before you read a word.
+> Read it once top to bottom. After that, jump to the stop you need. Everything written for FindYourFeathers wears these four shades of plum for now, so you can tell whose page it is before you read a word.
 
 <div class="rail"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>
 
@@ -145,7 +145,7 @@ Each proposal is a page in **markdown**, for your eyes and your helper's. A **PD
 
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 12h-5" /> <path d="M15 8h-5" /> <path d="M19 17V5a2 2 0 0 0-2-2H4" /> <path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" /></svg> Named `SOP-<Department>-<ID>-<name>`: `SOP-OPS-001` is the first operations procedure.
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="m9 12 2 2 4-4" /></svg> A **draft** until an owner tags an approved version; the tag is the approval.
-- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h20" /> <path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" /> <path d="m7 21 5-5 5 5" /></svg> Each one opens with a badge row in **this home's sage**, puts an icon beside each idea and a diagram where a picture explains the mechanism. A PDF arrives beside it once it is on GitHub.
+- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h20" /> <path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" /> <path d="m7 21 5-5 5 5" /></svg> Each one opens with a badge row in **this home's plum**, puts an icon beside each idea and a diagram where a picture explains the mechanism. A PDF arrives beside it once it is on GitHub.
 
 | Start with | Says |
 |---|---|

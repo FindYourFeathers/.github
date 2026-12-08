@@ -8,8 +8,8 @@
 
 *Read this one first. It takes five minutes, and it asks you for nothing.*
 
-![Walkthrough](https://img.shields.io/badge/Walkthrough-opening_your_gift-4f8a63?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--12--07-3f6e51?style=flat-square)
+![Walkthrough](https://img.shields.io/badge/Walkthrough-opening_your_gift-8c6aa0?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--07-6d517d?style=flat-square)
 ![For](https://img.shields.io/badge/For-Heather-64748b?style=flat-square)
 
 </div>

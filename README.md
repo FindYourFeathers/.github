@@ -7,9 +7,9 @@
 
 *The organisation's profile, its welcome decks, and the defaults every repository here shares.*
 
-![Holds](https://img.shields.io/badge/Holds-profile_·_decks_·_defaults-4f8a63?style=flat-square)
-[![Licence](https://img.shields.io/badge/Licence-MIT_·_CC_BY--SA-1f3b2c?style=flat-square)](./LICENSE)
-![Set up](https://img.shields.io/badge/Set_up-2026--11--23-3f6e51?style=flat-square)
+![Holds](https://img.shields.io/badge/Holds-profile_·_decks_·_defaults-8c6aa0?style=flat-square)
+[![Licence](https://img.shields.io/badge/Licence-MIT_·_CC_BY--SA-4b3657?style=flat-square)](./LICENSE)
+![Set up](https://img.shields.io/badge/Set_up-2026--11--23-6d517d?style=flat-square)
 ![For](https://img.shields.io/badge/For-Everyone_who_arrives-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** FindYourFeathers › `.github` · public · `main` is the working branch
