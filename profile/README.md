@@ -1,6 +1,7 @@
 <p align="center">
   <img alt="FindYourFeathers on GitHub: a beam of light enters a prism and leaves as twelve feathers, each its own colour, on a dark plum ground. A place being kept for Heather. A foundation, and nothing more yet." src="https://raw.githubusercontent.com/FindYourFeathers/.github/main/profile/assets/banner.svg" width="100%">
 </p>
+<p align="center"><sub><a href="https://findyourfeathers.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
 
 <p align="center">
   <a href="https://github.com/FindYourFeathers/.github/blob/main/OPENING-YOUR-GIFT.md"><img alt="Opening your gift" src="https://img.shields.io/badge/opening-your_gift-8c6aa0?style=flat-square"></a>
@@ -77,4 +78,4 @@ Their names are public; their contents are not.
 <p align="center">
   <img alt="The first banner of FindYourFeathers on GitHub, kept: twelve small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/FindYourFeathers/.github/main/profile/assets/banner-constellation.svg" width="100%">
 </p>
-<p align="center"><sub>The first banner, kept. One star for each repository.</sub></p>
+<p align="center"><sub>The first banner, kept. One star for each repository. <a href="https://findyourfeathers.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
