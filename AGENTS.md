@@ -25,7 +25,7 @@ This repository's `README.md`. Then, in this home's `ops-standard-operating-proc
 11. **No secrets, ever.** Never read, print or commit a `.env` file, a key, a token, a wallet file or a recovery phrase. Never ask anyone for a password or a sign-in code. If the secret scan stops a commit, name the file and the line, never the value, and tell your person. Do not go around it.
 12. **Never delete a file.** Move it with `git mv`, or mark it retired at the top. The record stays.
 13. **Leave the machinery to the technical steward.** Ask before you change `.github/`, `.githooks/`, `scripts/` or any setting of the repository.
-14. **A change that goes live may get an entry in the changelog** (`changelog-astro`, this home's private changelog repository), written by the helper who made the change. Today it holds two drafts and publishes nothing; an entry waits in `changelog/drafts/` until an owner says the changelog may open.
+14. **A change that goes live gets an entry in the changelog** (`changelog-astro`, this home's private changelog repository), written by the helper who made the change. The record is open to read (24 December 2026); an entry waits in `changelog/drafts/` until the change it describes is live.
 15. **Stop and ask** when you are unsure what Heather wants, or when a guard refuses you and you cannot see why. Do not guess, and do not fill the gap.
 16. **Nothing private.** This repository is public once it is on GitHub. No path on anyone's computer, no private repository's contents, and no helper's notes go in it.
 
