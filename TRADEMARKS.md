@@ -2,6 +2,14 @@
 
 *A draft kept ready for Heather, who is free to change it. Not legal advice.*
 
+## In short
+
+- The names, logos and marks here are not free to reuse, even though the code and words are openly licensed.
+- You may use a name to say what something is or where it came from.
+- Do not make it look as if its owner endorses you.
+
+## Whose names these are
+
 - **FindYourFeathers** is the name on this home's door. That name, and any name, logo or mark that arrives here later,
   belong to Heather. No registration is claimed here. These pages are kept for Heather by a lab; nothing here claims Heather's
   endorsement of anything until Heather says so.
