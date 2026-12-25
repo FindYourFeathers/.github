@@ -4,6 +4,10 @@
 <p align="center"><sub><a href="https://findyourfeathers.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
 
 <p align="center">
+  <a href="https://findyourfeathers.github.io/"><img alt="Front page: findyourfeathers.github.io" src="https://img.shields.io/badge/front_page-findyourfeathers.github.io-8c6aa0?style=flat-square"></a>
+  <a href="https://www.findyourfeathers.org"><img alt="Heather's own site: findyourfeathers.org" src="https://img.shields.io/badge/Heather%27s_own_site-findyourfeathers.org-4b3657?style=flat-square"></a>
+  <a href="https://findyourfeathers.github.io/changelog-astro-public/"><img alt="Find Your Feathers AstroLog: changelog and library" src="https://img.shields.io/badge/AstroLog-changelog_%26_library-6d517d?style=flat-square"></a>
+  <a href="https://findyourfeathers.github.io/reading-room-public/"><img alt="Reading room, for visitors" src="https://img.shields.io/badge/reading_room-for_visitors-8c6aa0?style=flat-square"></a>
   <a href="https://github.com/FindYourFeathers/.github/blob/main/OPENING-YOUR-GIFT.md"><img alt="Opening your gift" src="https://img.shields.io/badge/opening-your_gift-8c6aa0?style=flat-square"></a>
   <img alt="Status: a place being kept" src="https://img.shields.io/badge/status-a_place_being_kept-4b3657?style=flat-square">
   <img alt="Set up on 2026-11-23" src="https://img.shields.io/badge/set_up-2026--11--23-6d517d?style=flat-square">
